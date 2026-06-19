@@ -4,7 +4,7 @@
 	"name": "go-website-devcontainer",
 	"image": "mcr.microsoft.com/devcontainers/go:1-1.22-bookworm",
 	"features": {
-		"ghcr.io/devcontainers/features/node:1": {}
+		"ghcr.io/devcontainers/features/node:2": {}
 	},
 	"forwardPorts": [8000],
 	"postCreateCommand": "go install github.com/a-h/templ/cmd/templ@latest",
